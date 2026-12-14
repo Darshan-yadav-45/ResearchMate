@@ -7,7 +7,6 @@
 [![Database](https://img.shields.io/badge/Database-SQLite%20SQLAlchemy-lightgrey.svg)](https://www.sqlite.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
----
 
 ## 1. Executive Summary & Overview
 
